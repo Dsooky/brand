@@ -37,6 +37,8 @@ Open `index.html` in a browser. Or run a small server:
 npx serve .
 ```
 
-## Put it online (GitHub Pages)
+## Live site
 
-Repo **Settings → Pages → Source: Deploy from a branch → `main` / root**. The site will be at `https://<your-user>.github.io/brand/`.
+https://dsooky.github.io/brand/
+
+GitHub Pages serves the `gh-pages` branch. You don't need to touch it: every push to `main` copies `main` to `gh-pages` (see `.github/workflows/update-site.yml`), and the site updates in about a minute.
